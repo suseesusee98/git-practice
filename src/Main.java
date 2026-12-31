@@ -17,5 +17,6 @@ public class Main {
         }
 
         System.out.println("Pending: " + service.pendingCount());
+        System.out.println("Learning Git and DevOps!");
     }
 }
